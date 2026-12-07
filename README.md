@@ -1,14 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-    <img src="assets/banner-light.svg" alt="CircLΣMoon · Embedded · Robotics · Edge AI" width="100%" />
+    <img src="assets/banner-light.svg" alt="circlemoon · Embedded · Robotics · Edge AI" width="100%" />
   </picture>
-</p>
-
-<p align="center">
-  <a href="https://www.circlemoon.top"><img src="https://img.shields.io/badge/Blog-circlemoon.top-3B915D?style=for-the-badge" alt="Blog" /></a>
-  <img src="https://img.shields.io/badge/SYSU-SEIT-005826?style=for-the-badge" alt="SYSU SEIT" />
-  <img src="https://img.shields.io/badge/Guangzhou-China-111827?style=for-the-badge" alt="Guangzhou, China" />
 </p>
 
 I work where firmware meets robots — MCU drivers, RTOS and DSP on one end, robot-arm control, VLA policy deployment and edge NPU inference on the other.
