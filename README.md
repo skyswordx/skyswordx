@@ -5,14 +5,6 @@
   </picture>
 </p>
 
-I work where firmware meets robots — MCU drivers, RTOS and DSP on one end, robot-arm control, VLA policy deployment and edge NPU inference on the other.
-
-<details>
-<summary><b>中文简介</b></summary>
-<br>
-中山大学电子与信息工程学院（SEIT）学生。关注嵌入式与机器人：一端是 MCU 驱动、RTOS 与信号处理，另一端是机械臂控制、VLA 策略部署与端侧 NPU 推理。
-</details>
-
 ## Selected projects
 
 <table>
