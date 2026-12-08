@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-    <img src="assets/banner-light.svg" alt="circlemoon · Embedded · Robotics · Edge AI" width="100%" />
+    <img src="assets/banner-light.svg" alt="circlemoon" width="100%" />
   </picture>
 </p>
 
